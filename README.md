@@ -103,8 +103,4 @@ Kendala tersebut diselesaikan melalui pemeriksaan rangkaian, penyesuaian program
 - **Wokwi:** [Masukkan link proyek Wokwi]
 - **Video Demonstrasi:** [Masukkan link video demonstrasi]
 
----
 
-**ECO-THROTTLE – KHAD TEAM UMY**  
-Divisi Electrical & Technology  
-Open Recruitment 2026
